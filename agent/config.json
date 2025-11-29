@@ -1,0 +1,6 @@
+{
+    "panel_url": "http://127.0.0.1:8080/api/agent",
+    "agent_token": "SECRET_AGENT_TOKEN_123456",
+    "data_dir": "/etc/opentunnel/users",
+    "opentunnel_bin": "/usr/local/bin/opentunnel"
+}
